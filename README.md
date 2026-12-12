@@ -179,50 +179,43 @@ BatchNormalizationがない方が精度がよかった。基本的にBatchNormal
 
 ### 7.1 Requirements（必要なライブラリ）
 
-- Python 3.x
+- Python 3.12.5
 - NumPy
 - Matplotlib
 - scikit-learn
 
-必要なライブラリは以下のコマンドでインストールできる。
+### 7.2 Execution Steps（実行手順）
+
+#### 1. リポジトリをClone
 
 ```bash
-pip install numpy matplotlib scikit-learn
-```
-
-### 7.2 Dataset Preparation（データセットの準備）
-
-MNISTデータセットを使用する。
-本プロジェクトでは、dataset/mnist.py に定義されている load_mnist() を利用してデータセットを読み込む。データセットがローカルに存在しない場合は、自動的にダウンロード・変換を行い、dataset/mnist.pkl として保存する。
-
-### 7.3 Execution Steps（実行手順）
-
-1. GitHubからリポジトリをCloneする。
-
-```bash
-git clone [リポジトリURL]
-```
-
-2. プロジェクトのディレクトリに移動する。
-
-```bash
+git clone https://github.com/Yk-Asuna/mnist-numpy-neural-network.git
 cd mnist-numpy-neural-network
 ```
 
-3. 必要なライブラリをインストールする。
+#### 2. 必要なライブラリをインストール
 
 ```bash
-pip install numpy matplotlib scikit-learn
+python -m pip install -r requirements.txt
 ```
-4. params フォルダに配置されている学習済みモデルのパラメータファイルを使用する。
 
-5. 以下のコマンドでテストデータによる精度評価を実行する。
+#### 3. MNISTデータセットの準備
+
+初回実行時、MNISTデータセットが存在しない場合は、自動的にダウンロード・変換されます。
+
+#### 4. 学習の実行
+
+```bash
+python mnist_train.py
+```
+
+#### 5. テストデータによる評価・グラフ作成
 
 ```bash
 python mnist_test.py
 ```
 
-6. 実行が完了すると、`results`フォルダには以下のファイルが生成される。
+実行が完了すると、`results`フォルダには以下のファイルが生成される。
 
 -`test_accuracy.csv`: 各モデルのテスト精度
 -`activation_comparison.png`: 活性化関数の比較グラフ
