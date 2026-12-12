@@ -9,3 +9,7 @@ venv/
 # Environment variables
 .env
 .env.*
+
+# MNIST dataset
+dataset/mnist.pkl
+dataset/*.gz
