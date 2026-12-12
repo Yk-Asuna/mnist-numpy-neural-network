@@ -1,4 +1,4 @@
-py# MNIST Classification with Numpy
+# MNIST Classification with Numpy
 
 ## 1. Overview (概要)
 本プロジェクトは、オライリー・ジャパンから刊行されている『ゼロから作るDeep Learning ― Pythonで学ぶディープラーニングの理論と実装』（以下、ゼロつく1）で学んだ内容をアウトプットすることを目的としている。
