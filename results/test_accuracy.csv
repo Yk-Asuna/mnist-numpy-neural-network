@@ -1,0 +1,8 @@
+﻿file_name,activation,weight_init,batchNorm,optimizer,learning_rate,accuracy
+mnist_relu_relu_bn_adam_lr0.001.pkl,relu,relu,True,adam,0.001,0.9723
+mnist_sigmoid_relu_bn_adam_lr0.001.pkl,sigmoid,relu,True,adam,0.001,0.9803
+mnist_relu_sigmoid_bn_adam_lr0.001.pkl,relu,sigmoid,True,adam,0.001,0.9826
+mnist_relu_relu_no_bn_adam_lr0.001.pkl,relu,relu,False,adam,0.001,0.9813
+mnist_relu_relu_bn_adam_lr0.01.pkl,relu,relu,True,adam,0.01,0.9809
+mnist_relu_relu_bn_adam_lr0.0001.pkl,relu,relu,True,adam,0.0001,0.9789
+mnist_relu_relu_bn_adam_lr1e-05.pkl,relu,relu,True,adam,1e-05,0.9701
