@@ -5,6 +5,7 @@ import pickle
 import numpy as np
 from common.multi_layer_net import MultiLayerNet
 from common.trainer import Trainer
+import os
 
 (x_train, t_train), (x_test, t_test) = load_mnist(normalize=True, one_hot_label=False)
 print(x_train.shape)
@@ -67,10 +68,9 @@ for fold, (train_idx, val_idx) in enumerate(skf.split(x_train, t_train), start=1
             f"mnist_{activation}_{weight_init}_"
             f"{batch_norm}_{optimizer}_lr{lr}.pkl"
         ) 
-        
-        # file_path = os.path.join('/kaggle/working', file_name)
-        # network.save_params(file_path) 
-        network.save_params(file_name)
+
+        file_path = os.path.join('params', file_name)
+        network.save_params(file_path)
                
 
 
